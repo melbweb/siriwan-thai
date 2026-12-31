@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="description" content="Preview website for Siriwan Thai Restaurant, 27 Watsonia Road, Watsonia.">
+<title>Siriwan Thai · Watsonia, Melbourne</title>
+<style>
+
+
+
+:root{--bg:#f6f4ef;--ink:#1c1c1c;--muted:#5c5a55;--card:#fff;--line:#e6e1d6;--brand:#1f4d3a;--brand2:#c4a46a;--hero:#16382b;--heroink:#f7f4ec}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+.wrap{width:min(1080px,calc(100% - 32px));margin:0 auto}
+header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:68px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:700;letter-spacing:.01em}
+.brand img{height:42px;width:auto;border-radius:6px}
+.nav nav{display:flex;gap:16px;align-items:center;font-size:14px}
+.nav nav a{text-decoration:none;color:var(--muted)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:999px;padding:12px 18px;text-decoration:none;font-weight:650;border:1px solid transparent}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-ghost{border-color:rgba(255,255,255,.45);color:#fff}
+.btn-light{background:#fff;color:var(--brand)}
+.hero{background:var(--hero);color:var(--heroink);padding:42px 0 48px}
+.hero-grid{display:grid;gap:28px}
+.kicker{text-transform:uppercase;letter-spacing:.14em;font-size:12px;opacity:.8;margin:0 0 10px}
+h1{font-size:clamp(32px,6vw,56px);line-height:1.05;margin:0 0 14px;letter-spacing:-.03em}
+.lead{font-size:18px;max-width:38rem;margin:0 0 22px;opacity:.92}
+.actions{display:flex;flex-wrap:wrap;gap:10px}
+.hero img.photo{width:100%;border-radius:18px;object-fit:cover;max-height:460px}
+.rating{display:inline-flex;gap:8px;align-items:center;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:6px 12px;font-size:14px;margin-bottom:14px}
+section{padding:56px 0}
+h2{font-size:clamp(26px,4vw,36px);margin:0 0 8px;letter-spacing:-.02em}
+.sub{color:var(--muted);margin:0 0 24px;max-width:40rem}
+.grid{display:grid;gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px}
+.card h3{margin:0 0 6px;font-size:18px}
+.card p{margin:0;color:var(--muted)}
+.svc img{width:100%;height:170px;object-fit:cover;border-radius:12px;margin-bottom:12px}
+.reviews{display:grid;gap:14px}
+blockquote{margin:0;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px}
+blockquote p{margin:0 0 10px;font-size:17px}
+blockquote footer{color:var(--muted);font-size:14px}
+.stars{color:#c5922c;letter-spacing:1px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{background:#fff;border:1px solid var(--line);border-radius:999px;padding:7px 12px;font-size:14px}
+.contact{display:grid;gap:16px}
+.contact a{color:var(--brand);font-weight:650}
+.gallery{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.gallery img{width:100%;height:180px;object-fit:cover;border-radius:12px}
+footer.site{padding:28px 0 96px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+.preview{margin-top:8px;font-size:12px;opacity:.8}
+.dock{position:fixed;left:0;right:0;bottom:0;display:flex;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.94);border-top:1px solid var(--line);z-index:30}
+.dock a{flex:1}
+.split{display:grid;gap:22px;align-items:center}
+@media(min-width:800px){
+  .hero-grid,.split{grid-template-columns:1.1fr .9fr}
+  .grid.three{grid-template-columns:repeat(3,1fr)}
+  .grid.two{grid-template-columns:repeat(2,1fr)}
+  .reviews{grid-template-columns:repeat(3,1fr)}
+  .gallery{grid-template-columns:repeat(3,1fr)}
+  .gallery img{height:220px}
+  .dock{display:none}
+  footer.site{padding-bottom:36px}
+  .contact{grid-template-columns:1fr 1fr}
+}
+@media(max-width:799px){
+  .nav nav a:not(.btn){display:none}
+}
+
+.logo-plate{background:#111;padding:8px 10px;border-radius:8px}
+
+:root{--bg:#f4f4f2;--ink:#161616;--muted:#5b5b57;--card:#fff;--line:#e4e2dc;--brand:#b42318;--hero:#141414;--heroink:#f7f5f2}
+.nav nav a.btn-primary{color:#fff}
+.btn{white-space:nowrap}
+
+:root{--bg:#fbf7f0;--ink:#26190f;--muted:#6b5645;--line:#eedfcd;--brand:#b5451b;--hero:#6e2a12;--heroink:#fff6ec}.nav nav a.btn-primary{color:#fff}
+.wordmark{font-weight:800;font-size:20px;letter-spacing:-.01em}
+.heroart{border-radius:18px;min-height:260px;display:flex;align-items:center;justify-content:center;text-align:center;padding:28px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.16)}
+.hours{width:100%;border-collapse:collapse}
+.hours td{padding:7px 0;border-bottom:1px solid var(--line)}
+.hours td:last-child{text-align:right;font-weight:600}
+.menu{width:100%;border-collapse:collapse}
+.menu td{padding:10px 0;border-bottom:1px solid var(--line)}
+.menu td:last-child{text-align:right;font-weight:650;white-space:nowrap}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <a class="brand" href="#top"><span class="wordmark">Siriwan Thai</span></a>
+  <nav>
+    <a href="#menu">Menu</a><a href="#hours">Hours</a><a href="#contact">Contact</a>
+    <a class="btn btn-primary" href="tel:0394245060">Call</a>
+  </nav>
+</div></header>
+<main id="top">
+<section class="hero"><div class="wrap hero-grid">
+  <div>
+    <p class="kicker">27 Watsonia Road, Watsonia</p>
+    <div class="rating"><span class="stars">★★★★☆</span> 4.2 from 135 Google reviews</div>
+    <h1>Thai food in Watsonia</h1>
+    <p class="lead">Siriwan Thai Restaurant strips away pretence to serve authentic Thai food that celebrates straightforward flavour.</p>
+    <div class="actions">
+      <a class="btn btn-light" href="tel:0394245060">Call (03) 9424 5060</a><a class="btn btn-ghost" href="mailto:info@siriwan.com.au">Email us</a>
+    </div>
+  </div>
+  <div class="heroart"><div><div style="font-size:48px;font-weight:800;letter-spacing:-.03em">Siriwan Thai</div><div style="letter-spacing:.18em;text-transform:uppercase;font-size:13px;opacity:.85">The Simplicity of Thai Food</div><div style="margin-top:14px;opacity:.85">Watsonia</div></div></div>
+</div></section>
+<section id="menu"><div class="wrap"><h2>Our menu</h2><p class="sub">Over 60 dishes, with dine-in, takeaway and delivery.</p><div class="grid three"><article class="card"><h3>Over 60 dishes</h3><p>A menu with vegetarian, gluten free and dairy free options.</p></article><article class="card"><h3>Online ordering</h3><p>Order online through Siriwan.orderup, Uber Eats or DoorDash.</p></article><article class="card"><h3>Delivery, takeaway and dine-in</h3><p>Delivery, takeaway and dine-in, with options for vegans and vegetarians.</p></article></div><div class="chips" style="margin-top:18px"><span class="chip">Lunch</span><span class="chip">Dinner</span><span class="chip">Delivery</span><span class="chip">Takeaway</span><span class="chip">Dine-in</span><span class="chip">Vegan options</span><span class="chip">Vegetarian options</span><span class="chip">Gluten free</span><span class="chip">Dairy free</span></div></div></section><section id="hours" style="background:#f6ecdf"><div class="wrap split"><div><h2>Opening hours</h2><p class="sub">Hours as listed on the restaurant's own website (archived copy, June 2026).</p><table class="hours"><tr><td>Lunch, Wednesday to Saturday</td><td>11:30 am – 2:30 pm</td></tr><tr><td>Dinner, Wednesday to Sunday</td><td>5:00 pm – 8:30 pm</td></tr><tr><td>Monday and Tuesday</td><td>Closed</td></tr></table></div><div><h2>Find us</h2><p>27 Watsonia Road, Watsonia VIC 3087</p><p><a href="mailto:info@siriwan.com.au">info@siriwan.com.au</a></p></div></div></section>
+
+<section id="contact"><div class="wrap contact">
+  <div>
+    <h2>Contact</h2>
+    <p class="sub">27 Watsonia Rd, Watsonia VIC 3087</p>
+    <p><a href="tel:0394245060">(03) 9424 5060</a><br>
+    <a href="mailto:info@siriwan.com.au">info@siriwan.com.au</a><br>
+    <a href="https://www.facebook.com/siriwanthairestaurant" target="_blank" rel="noopener">Facebook: Siriwan Thai</a><br>
+    <a href="https://www.instagram.com/siriwan.thai/" target="_blank" rel="noopener">Instagram @siriwan.thai</a></p>
+  </div>
+  <div class="card">
+    <h3>Opening hours</h3><table class="hours"><tr><td>Lunch, Wed to Sat</td><td>11:30 am – 2:30 pm</td></tr><tr><td>Dinner, Wed to Sun</td><td>5:00 pm – 8:30 pm</td></tr><tr><td>Monday and Tuesday</td><td>Closed</td></tr></table>
+  </div>
+</div></section>
+</main>
+<footer class="site"><div class="wrap">
+  <div>Siriwan Thai · 27 Watsonia Rd, Watsonia VIC 3087</div>
+  <div class="preview">Preview site designed by melbweb</div>
+</div></footer>
+<div class="dock">
+  <a class="btn btn-primary" href="tel:0394245060">Call (03) 9424 5060</a><a class="btn btn-light" href="mailto:info@siriwan.com.au">Email</a>
+</div>
+</body>
+</html>
